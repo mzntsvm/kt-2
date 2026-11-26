@@ -1,0 +1,17 @@
+{
+  "name": "kt02",
+  "version": "1.0.0",
+  "description": "REST API каталога товаров",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "joi": "^17.13.3",
+    "multer": "^2.0.0"
+  }
+}
